@@ -73,8 +73,8 @@ int main(void)
     }
     
     
-    printf("row:%d,%d,%d",r0,r1,r2);
-    printf("cols:%d,%d,%d,%d",c0,c1,c2,c3);
+    printf("row:%d,%d,%d\n",r0,r1,r2);
+    printf("col:%d,%d,%d,%d\n",c0,c1,c2,c3);
     printf("sum:%d",total);
     
     return 0;
